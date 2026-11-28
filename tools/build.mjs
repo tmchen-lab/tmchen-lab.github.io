@@ -26,7 +26,7 @@ const groupPubs = publications.filter((p) => p.year >= GROUP_START);
 const earlyPubs = publications.filter((p) => p.year < GROUP_START);
 const { pi, members, alumni_senior: alumniSenior = [], alumni } = load("team.json");
 /* Members are shown in this order; "role" overrides the default label under the name. */
-const ROLE_ORDER = ["scientist", "postdoc", "phd", "engineer", "staff", "master", "undergrad"];
+const ROLE_ORDER = ["scientist", "engineer", "postdoc", "phd", "staff", "master", "undergrad"];
 const ROLE_LABEL = { scientist: "Research Scientist", postdoc: "Postdoctoral Researcher", phd: "PhD Student", staff: "Research Staff", master: "Master’s Student", undergrad: "Undergraduate Student", engineer: "R&amp;D Engineer" };
 const rank = (c) => { const i = ROLE_ORDER.indexOf(c); return i < 0 ? ROLE_ORDER.length : i; };
 const sortedMembers = members.map((m, i) => [m, i]).sort((a, b) => rank(a[0].category) - rank(b[0].category) || a[1] - b[1]).map(([m]) => m);

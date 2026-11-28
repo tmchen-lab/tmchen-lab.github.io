@@ -70,6 +70,13 @@
       "photo": "assets/people/2026/huan-yu-hsu.jpg"
     },
     {
+      "name": "Yi-Hung Chiu",
+      "zh": "邱藝鋐",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/yi-hung-chiu.jpg"
+    },
+    {
       "name": "Wei-Jin Huang",
       "zh": "黃煒晉",
       "category": "master",
@@ -89,13 +96,6 @@
       "category": "master",
       "role": "",
       "photo": "assets/people/2026/ruei-chian-weng.jpg"
-    },
-    {
-      "name": "Yi-Hung Chiu",
-      "zh": "邱藝鋐",
-      "category": "master",
-      "role": "",
-      "photo": "assets/people/2026/yi-hung-chiu.jpg"
     },
     {
       "name": "Jyun-Lin Chen",

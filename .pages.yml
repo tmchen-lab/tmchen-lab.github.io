@@ -134,7 +134,7 @@ content:
           - { name: bio, label: Biography paragraphs, type: text, list: true }
       - name: members
         label: Current members
-        description: The website sorts people by position (research scientist, postdoc, PhD, research staff, master, undergraduate); within a position, people keep this list's order. Portraits are cropped to 4:5 automatically.
+        description: The website sorts people by position (research scientist, R&D engineer, postdoc, PhD, research staff, master, undergraduate); within a position, people keep this list's order. Portraits are cropped to 4:5 automatically.
         type: object
         list:
           collapsible:
