@@ -1,0 +1,92 @@
+{
+  "slides": [
+    {
+      "label": "Quantum computer",
+      "src": "assets/photos/slide-dilution-fridge.jpg",
+      "alt": "The gold-plated cold stages of a dilution refrigerator, wired with coaxial lines, glowing against black.",
+      "focus": "center",
+      "title": "Dilution refrigerator",
+      "author": "",
+      "licence": "Own photo",
+      "source": "",
+      "fit": "fill"
+    },
+    {
+      "label": "Superconducting qubits",
+      "src": "assets/photos/slide-chip.jpg",
+      "alt": "A superconducting quantum chip under the microscope: meandering resonators and qubits drawn in electric blue on a dark grid.",
+      "focus": "30% center",
+      "title": "A quantum simulator based on 11 superconducting qubits",
+      "author": "FMNLab",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_quantum_simulator_based_on_11_superconducting_qubits.png",
+      "fit": "fill",
+      "credit": "Adapted from FMNLab, CC BY 4.0"
+    },
+    {
+      "label": "Quantum materials",
+      "src": "assets/photos/slide-quasicrystal.jpg",
+      "alt": "A circular quasicrystal tiling: a twelve-pointed star of coloured rhombi and squares over a moiré interference pattern.",
+      "focus": "70% center",
+      "title": "Quasicrystal tiling",
+      "author": "",
+      "licence": "Own photo",
+      "source": "",
+      "fit": "whole"
+    }
+  ],
+  "research": {
+    "src": "assets/photos/fridge-panel.jpg",
+    "alt": "The gas-handling control panel of our dilution refrigerator, with its blue valve lights.",
+    "title": "Our dilution refrigerator",
+    "author": "Nanoelectronics Lab",
+    "licence": "",
+    "source": "",
+    "focus": "60% center"
+  },
+  "publications": {
+    "src": "assets/photos/lab-instrument-bw.jpg",
+    "alt": "A black-and-white photograph of a laboratory instrument inside an aluminium frame.",
+    "author": "Nanoelectronics Lab",
+    "focus": "60% center"
+  },
+  "news": {
+    "src": "assets/photos/glovebox.jpg",
+    "alt": "The glovebox in our lab, its black gloves reaching out towards the room.",
+    "author": "Nanoelectronics Lab",
+    "focus": "70% center"
+  },
+  "join": {
+    "src": "assets/photos/lab-yellow.jpg",
+    "alt": "Our lab, bathed in the amber light of a lithography yellow room.",
+    "title": "Our lab",
+    "author": "Nanoelectronics Lab",
+    "licence": "",
+    "source": "",
+    "focus": ""
+  },
+  "contact": {
+    "src": "assets/photos/ncku-banyan-sunset.jpg",
+    "alt": "The great banyan tree on the NCKU campus lawn at sunset, beside a colonnaded old building.",
+    "author": "Nanoelectronics Lab",
+    "focus": "65% center"
+  },
+  "team": {
+    "src": "assets/people/team-2026.jpg",
+    "alt": "The group, about thirty people, smiling and flashing peace signs outside a brick-walled restaurant at night.",
+    "title": "Group photo",
+    "author": "",
+    "licence": "Own photo",
+    "source": "",
+    "focus": "center 45%"
+  },
+  "team_banner": {
+    "src": "assets/people/team-2026-banner.jpg",
+    "alt": "The group, about thirty people, smiling and flashing peace signs outside a brick-walled restaurant at night.",
+    "title": "Group photo",
+    "author": "",
+    "licence": "Own photo",
+    "source": "",
+    "focus": "center 45%"
+  }
+}

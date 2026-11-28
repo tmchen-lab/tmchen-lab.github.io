@@ -1,0 +1,19 @@
+{
+  "group": "Tse-Ming Chen Group",
+  "department": "Department of Physics, National Cheng Kung University",
+  "qfort": "Center for Quantum Frontiers of Research & Technology (QFort)",
+  "qfort_url": "https://qfort.ncku.edu.tw/",
+  "address": "QFort & Department of Physics\n2nd Floor, Science Building\nNational Cheng Kung University\nNo. 1 University Road\nTainan 701, Taiwan",
+  "address_short": "No. 1 University Road, Tainan 701, Taiwan",
+  "address_zh": "國立成功大學\n前沿量子科技研究中心\n成功校區 理學教學大樓 2樓\n701 臺南市東區大學路1號",
+  "lab_phone": "+886-6-2757575 ext. 65038",
+  "qfort_phone": "+886-6-2757575 ext. 65032",
+  "maps_url": "https://maps.app.goo.gl/EFh8g1jv1SHz1KYd9",
+  "intros": {
+    "team": "Meet the people who make our lab a place to explore, learn, and have fun together.",
+    "publications": "Discover what we’ve explored, what we’ve learned, and what we’ve accomplished.",
+    "news": "A little science, a little celebration, and a glimpse of what’s happening in our lab.",
+    "contact": "Curious about our research? Want to work with us? Or just say hello? Don’t be shy!"
+  },
+  "footer_address": "Tse-Ming Chen Group\nDepartment of Physics\nNational Cheng Kung University\nNo. 1 University Road, Tainan 701, Taiwan"
+}

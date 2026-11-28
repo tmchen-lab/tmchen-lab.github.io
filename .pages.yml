@@ -1,0 +1,308 @@
+# Pages CMS configuration: the editing forms at https://app.pagescms.org
+# Each entry below is one item in the editor's sidebar, backed by a JSON file in content/.
+# Saving in the editor commits to GitHub; the site then rebuilds and republishes itself
+# (see .github/workflows/deploy.yml).
+
+media:
+  input: assets
+  output: assets
+  extensions: [jpg, jpeg, png, webp, svg]
+
+content:
+  # ---------------------------------------------------------------- News
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    format: json
+    fields:
+      - name: items
+        label: News items
+        description: Add an item anywhere in the list; the website always shows the newest first.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date} · {title}"
+        fields:
+          - name: date
+            label: Date
+            type: string
+            required: true
+            description: "YYYY-MM, for example 2026-03. Use just YYYY if the month is unknown."
+            pattern:
+              regex: "^\\d{4}(-\\d{2})?$"
+              message: "Use YYYY-MM or YYYY"
+          - name: title
+            label: Headline
+            type: string
+            description: "Short and fun, e.g. Electrons line up in a zigzag"
+          - name: zh
+            label: Chinese text (optional)
+            type: text
+          - name: en
+            label: English text
+            type: text
+            required: true
+            description: "Plain text. For subscripts write MoS<sub>2</sub>; for bold write <b>bold</b>."
+          - name: paper
+            label: Paper (optional)
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: authors, label: Authors, type: text }
+              - { name: cite, label: Citation, type: string, description: "e.g. Phys. Rev. Lett. <b>137</b>, 076301 (2026)" }
+              - { name: url, label: Link (DOI or journal page), type: string }
+          - name: links
+            label: Extra links (optional)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Link text, type: string }
+              - { name: url, label: Address, type: string }
+          - name: press
+            label: Press coverage (optional)
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Headline and source, type: string, description: "e.g. 電晶體革命 成大研究躍國際期刊（聯合報系）" }
+              - { name: url, label: Link (optional), type: string }
+          - name: image
+            label: Photo (optional)
+            type: object
+            fields:
+              - { name: src, label: Photo, type: image, options: { path: assets/news } }
+              - { name: alt, label: Photo description (for screen readers), type: string }
+              - { name: small, label: Show as a small thumbnail (for journal covers and small pictures), type: boolean }
+              - { name: medium, label: Show the photo smaller (for figures that look too big), type: boolean }
+
+  # -------------------------------------------------------- Publications
+  - name: publications
+    label: Publications
+    type: file
+    path: content/publications.json
+    format: json
+    fields:
+      - name: articles
+        label: Journal articles
+        description: Add anywhere; the website sorts by year (newest first). Papers up to 2010 appear under “2010 and earlier”. Mark corresponding authors with an asterisk, e.g. Tse-Ming Chen*.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} · {title}"
+        fields:
+          - { name: year, label: Year, type: number, required: true }
+          - { name: title, label: Title, type: string, required: true, description: "Subscripts: MoS<sub>2</sub>" }
+          - { name: authors, label: Authors, type: text, required: true }
+          - { name: journal, label: Journal (abbreviated), type: string, description: "e.g. Phys. Rev. Lett." }
+          - { name: vol, label: "Volume (leave empty for a preprint)", type: string }
+          - { name: pages, label: Pages or article number, type: string }
+          - { name: url, label: Link (DOI or journal page), type: string }
+          - name: tags
+            label: Highlights
+            type: select
+            options:
+              multiple: true
+              values: ["Editors’ Suggestion", "On the Cover", "Featured in Physics", "Invited Editorial", "Preprint"]
+          - name: also
+            label: See also (optional)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Link text, type: string }
+              - { name: url, label: Address, type: string }
+
+  # ---------------------------------------------------------------- Team
+  - name: team
+    label: Team
+    type: file
+    path: content/team.json
+    format: json
+    fields:
+      - name: pi
+        label: Principal investigator
+        type: object
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: zh, label: Chinese name, type: string }
+          - { name: title, label: Title and affiliation, type: string }
+          - { name: photo, label: Portrait, type: image, options: { path: assets/people/2026 }, description: "Portrait 4:5 (e.g. 640×800), face near the top third." }
+          - { name: email, label: Email, type: string }
+          - { name: phone, label: Phone, type: string }
+          - { name: orcid, label: ORCID link, type: string, description: "e.g. https://orcid.org/0000-0002-1972-8689" }
+          - { name: bio, label: Biography paragraphs, type: text, list: true }
+      - name: members
+        label: Current members
+        description: The website sorts people by position (research scientist, postdoc, PhD, research staff, master, undergraduate); within a position, people keep this list's order. Portraits are cropped to 4:5 automatically.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} · {category}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: zh, label: Chinese name, type: string }
+          - name: category
+            label: Position
+            type: select
+            required: true
+            options:
+              values:
+                - { name: scientist, label: Research Scientist }
+                - { name: postdoc, label: Postdoctoral Researcher }
+                - { name: phd, label: PhD Student }
+                - { name: staff, label: Research Staff }
+                - { name: master, label: Master’s Student }
+                - { name: undergrad, label: Undergraduate Student }
+                - { name: engineer, label: R&D Engineer }
+          - { name: role, label: Title shown under the name (optional), type: string, description: "Leave empty to show the position, e.g. PhD Student. Fill in to override, e.g. Engineer." }
+          - { name: photo, label: Portrait, type: image, options: { path: assets/people/2026 } }
+      - name: alumni_senior
+        label: "Alumni: postdoctoral researchers and PhD"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} · {period}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: zh, label: Chinese name, type: string }
+          - { name: period, label: Position and years, type: string, description: "e.g. PhD 2015–2020 or Postdoc 2017–2018" }
+          - { name: first, label: Next position, type: string, description: "Where they went after the group, e.g. Postdoc at RIKEN, Japan" }
+          - { name: now, label: Current position (only if different), type: string, description: "Shown in brackets after the next position" }
+      - name: alumni
+        label: "Alumni: master and undergraduate"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} · {period}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: zh, label: Chinese name, type: string }
+          - { name: period, label: Degree and years, type: string, description: "e.g. MSc 2019–2021" }
+
+  # ------------------------------------------------------------ Research
+  - name: research
+    label: Research
+    type: file
+    path: content/research.json
+    format: json
+    fields:
+      - { name: intro, label: Introduction, type: text }
+      - name: groups
+        label: Research areas (groups)
+        description: Shown in this order at the top of the page and down the page. Each theme below picks one of these by its short name.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - { name: id, label: Short name, type: string, pattern: "^[a-z0-9-]+$", description: "Lower-case, no spaces, e.g. superconducting" }
+          - { name: title, label: Title, type: string }
+          - { name: intro, label: One or two sentences (optional), type: text }
+      - name: themes
+        label: Research themes
+        description: Themes are shown under their area, in this order, and numbered across the page.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - { name: group, label: Research area, type: string, description: "The short name of its area, e.g. quantum-matter, semiconductor or superconducting" }
+          - { name: id, label: Short name for links, type: string, pattern: "^[a-z0-9-]+$", description: "Lower-case, no spaces, e.g. moire" }
+          - { name: title, label: Title, type: string }
+          - { name: art, label: Picture, type: image, options: { path: assets/art } }
+          - { name: caption, label: Picture caption, type: string }
+          - { name: body, label: Paragraphs, type: text, list: true }
+          - name: refs
+            label: Key papers (optional)
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Title, type: string }
+              - { name: cite, label: Citation, type: string, description: "e.g. Kuo-En Chang et al., Phys. Rev. Lett. <b>137</b>, 076301 (2026)." }
+              - { name: url, label: Link, type: string }
+              - { name: cover, label: Journal cover image (optional), type: image, options: { path: assets/news } }
+
+  # -------------------------------------------------------- Front page
+  - name: home
+    label: Front page
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Small line above the headline, type: string }
+      - { name: headline, label: Headline, type: string }
+      - { name: intro, label: Introduction (keep it to one or two sentences), type: text, list: true }
+      - { name: team, label: "“The people” text", type: text }
+      - { name: join, label: "“Join the group” text", type: text }
+
+  # ------------------------------------------------------------- Photos
+  - name: photos
+    label: Page photos
+    type: file
+    path: content/photos.json
+    format: json
+    fields:
+      - name: slides
+        label: Front-page slideshow
+        description: Shown in this order, changing every 7 seconds. Three works best. Use dark, high-contrast pictures.
+        component: photo
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+      - { name: research, label: Research page, component: photo }
+      - { name: team, label: Front-page group photo, component: photo }
+      - { name: team_banner, label: Team page banner, component: photo }
+      - { name: publications, label: Publications page, component: photo }
+      - { name: news, label: News page, component: photo }
+      - { name: contact, label: Contact page, component: photo }
+      - { name: join, label: "Front page, “Join the group”", component: photo }
+
+  # ------------------------------------------------ Contact and page intros
+  - name: site
+    label: Contact details and page intros
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: group, label: Group name, type: string }
+      - { name: footer_address, label: Footer address (one line per row), type: text }
+      - { name: department, label: Department, type: string }
+      - { name: qfort, label: Second affiliation (QFort), type: string }
+      - { name: qfort_url, label: QFort website, type: string }
+      - { name: address, label: Address (one line per row), type: text }
+      - { name: address_short, label: Short address (footer), type: string }
+      - { name: address_zh, label: Chinese address (one line per row), type: text }
+      - { name: lab_phone, label: Laboratory phone, type: string }
+      - { name: qfort_phone, label: QFort administration office phone, type: string }
+      - { name: maps_url, label: Google Maps link, type: string }
+      - name: intros
+        label: Page introductions
+        type: object
+        fields:
+          - { name: team, label: Team page, type: text }
+          - { name: publications, label: Publications page, type: text }
+          - { name: news, label: News page, type: text }
+          - { name: contact, label: Contact page, type: text }
+
+components:
+  photo:
+    type: object
+    fields:
+      - { name: label, label: Slide name (slideshow only; read aloud by screen readers, not shown), type: string, description: "e.g. Quantum materials" }
+      - { name: src, label: Photo, type: image, options: { path: assets/photos } }
+      - { name: src_large, label: Larger version for sharp screens (optional), type: image, options: { path: assets/photos } }
+      - { name: alt, label: Photo description (for screen readers), type: string }
+      - { name: credit, label: Credit shown on the picture (slideshow only; optional), type: string, description: "e.g. Adapted from FMNLab" }
+      - name: fit
+        label: Framing (slideshow and page banners)
+        type: select
+        options:
+          values: [{ name: fill, label: "Fill the frame (may crop the edges)" }, { name: whole, label: "Show the whole picture" }]
+      - { name: focus, label: Focus point (optional), type: string, description: "Which part to keep when cropped, e.g. 'center 30%' or '70% center'. Leave empty for the centre." }

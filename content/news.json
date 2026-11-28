@@ -1,0 +1,712 @@
+{
+  "items": [
+    {
+      "date": "2026-11",
+      "title": "Dr. Kuo-En, off to TSMC!",
+      "zh": "賀　國恩取得博士學位，祝福加入台積電一切順利！",
+      "en": "Congratulations to Kuo-En on completing her PhD! After eight years in the lab, from her master’s through her doctorate, she is joining TSMC. We will miss her. Best of luck!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2026-kuo-en-farewell.jpg",
+        "alt": "The whole group smiling around a restaurant table at Kuo-En’s farewell dinner"
+      }
+    },
+    {
+      "date": "2026-08",
+      "title": "Where quasicrystal meets moiré",
+      "zh": "賀　國恩、衍廷、昇晉、予強、慶樺、秋華、穎枚等人在扭轉雙層石墨烯準晶–莫爾交界電子重構的研究工作發表於 Physical Review Letters，並獲選 PRL Editors' Suggestion 及當期封面。",
+      "en": "Congratulations to Kuo-En, Yen-Ting, Sheng-Chin, Yu-Chiang, Molly, Chiu-Hua and Ying-Mei, whose work on how electrons reorganize at the crossover between quasicrystal and moiré order in twisted bilayer graphene is published in Physical Review Letters as an Editors’ Suggestion and featured on the cover.",
+      "paper": {
+        "title": "Electronic reconstruction at the quasicrystal-moiré crossover in twisted bilayer graphene",
+        "authors": "Kuo-En Chang, Aitor Garcia-Ruiz, Ta-Lei Chou, Yen-Ting Liu, Sheng-Chin Ho, Yu-Chiang Hsieh, Ching-Hua Kao, Chiu-Hua Huang, Ying-Mei Yang, Kenji Watanabe, Takashi Taniguchi, Ming-Wen Chu, Ming-Hao Liu, and Tse-Ming Chen",
+        "cite": "Phys. Rev. Lett. <b>137</b>, 076301 (2026)",
+        "url": "https://doi.org/10.1103/jmsx-2g8l"
+      },
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2026-prl-cover.jpg",
+        "alt": "Physical Review Letters cover, 14 August 2026, showing a colourful twelvefold quasicrystal pattern",
+        "small": true
+      }
+    },
+    {
+      "date": "2026-08",
+      "title": "A helping hand with Dirac cones",
+      "zh": "賀　國恩、廷翰、衍廷參與之合作工作發表於 Advanced Science，研究石墨烯狄拉克錐工程應用於高效碘離子催化。",
+      "en": "Kuo-En, Ting-Han and Yen-Ting contributed to a collaborative study on engineering Dirac cones in graphene for efficient iodide catalysis, published in Advanced Science.",
+      "paper": {
+        "title": "Engineering Dirac cones in graphene for efficient iodide catalysis: insights by nanoscale electrochemistry",
+        "authors": "Yang-Sheng Lu, Kuo-En Chang, Ta-Lei Chou, Aitor Garcia-Ruiz, Ting-Han Lin, Yen-Ting Liu, Akichika Kumatani, Ming-Hao Liu, Kenji Watanabe, Takashi Taniguchi, Ming-Wen Chu, Tse-Ming Chen, Chun-Wei Chen, and Shao-Sian Li",
+        "cite": "Adv. Sci. <b>13</b>, e76835 (2026)",
+        "url": "https://doi.org/10.1002/advs.76835"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2026-09",
+      "title": "Our take on quantum geometry",
+      "zh": "則銘老師受邀擔任 Applied Physics Letters 量子幾何專題的客座編輯，特邀社論也正式出刊啦！",
+      "en": "Our invited editorial, “Quantum geometry in condensed matter: fundamentals and applications”, written with Arpit Arora and Joel I.-J. Wang, is published in Applied Physics Letters.",
+      "paper": {
+        "title": "Quantum geometry in condensed matter: fundamentals and applications",
+        "authors": "Arpit Arora, Joel I.-J. Wang, and Tse-Ming Chen",
+        "cite": "Appl. Phys. Lett. <b>129</b>, 130401 (2026)",
+        "url": "https://doi.org/10.1063/5.0354797"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2025-10",
+      "title": "Yu-Chiang heads to RIKEN",
+      "zh": "祝福　予強獲國科會補助赴國外從事博士後研究，前往日本理化學研究所（RIKEN）擔任博士後研究員，一切順利！",
+      "en": "Farewell to Yu-Chiang, who is joining RIKEN in Japan as a postdoctoral researcher with support from the NSTC Postdoctoral Research Abroad Program. Best of luck!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2025-05",
+      "title": "Listening to Kondo spins, on a chip",
+      "zh": "十年磨一劍！賀　舜聰、哲章、昇晉、銘緯、Luke、世翔、予強等人以準一維奈米窄道在晶片上量子感測近藤自旋的研究工作發表於 Nano Letters。",
+      "en": "Ten years in the making! Congratulations to Shun-Tsung, Che-Cheng, Sheng-Chin, Ming-Wei, Luke, Shih-Hsiang and Yu-Chiang, who use a quasi-one-dimensional nanoconstriction to sense Kondo spins on a chip. The project began back in 2015, and a decade later it is published in Nano Letters.",
+      "paper": {
+        "title": "On-chip quantum sensing of Kondo spins in a high-mobility quasi-one-dimensional nanoconstriction",
+        "authors": "Shun-Tsung Lo, Che-Cheng Wang, Sheng-Chin Ho, Jun-Hao Chang, Ming-Wei Chen, G. L. Creeth, L. W. Smith, Shih-Hsiang Chao, Yu-Chiang Hsieh, Pei-Tzu Wu, Yi-Cheng Wu, Chi-Te Liang, M. Pepper, J. P. Griffiths, I. Farrer, G. A. C. Jones, D. A. Ritchie, and Tse-Ming Chen",
+        "cite": "Nano Letters <b>25</b>, 7740–7747 (2025)",
+        "url": "https://doi.org/10.1021/acs.nanolett.5c00560"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2024-11",
+      "title": "A double win at Research Day",
+      "zh": "賀　予強榮獲理學院學生研究成果展博士論文組第一名；岱融榮獲壁報論文競賽院長獎！",
+      "en": "Research Day at the NCKU College of Science, and our lab brought home two big wins: first place for Yu-Chiang in the PhD thesis category, and the Dean’s Award in the poster competition for Dai-Rong. Congratulations to both!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2024-10",
+      "title": "Aziza from MIT, worth her salt",
+      "zh": "MIT 的 Aziza Almanakly 來訪！帶來精彩的演講，交流滿滿收穫滿滿。來到台南當然要帶她去鹽田體驗挑鹽，原來物理人也很會曬鹽 🧂",
+      "en": "Aziza Almanakly came all the way from MIT to visit us! She gave a wonderful talk, and we had great exchanges about all things quantum. Of course, we couldn’t let her leave Tainan without a field trip, so we put everyone to work at the salt fields. Turns out physicists make decent salt farmers 🧂",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2024-aziza-visit.jpg",
+        "alt": "Aziza and the group posing with rakes and bamboo baskets at a traditional salt field in Tainan"
+      }
+    },
+    {
+      "date": "2024-05",
+      "title": "A Max Planck director in old Tainan",
+      "zh": "熱烈歡迎德國馬克斯普朗克固態研究所 Jochen Mannhart 所長來訪！除了精彩的物理討論，也一起漫步台南老城 📷",
+      "en": "We were thrilled to host Jochen Mannhart, a director at the Max Planck Institute for Solid State Research and a world-renowned physicist! Between lively physics discussions, we went exploring Tainan’s old town together, and Jochen never once put down his camera 📷",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2024-mannhart-visit.jpg",
+        "alt": "Jochen Mannhart with two group members on a rainy street in Tainan’s old town, next to a red wall"
+      }
+    },
+    {
+      "date": "2023-01",
+      "title": "Talks that won the room",
+      "zh": "賀　國恩、予強榮獲台灣物理學會（TPS）年會口頭發表論文獎！",
+      "en": "Kuo-En and Yu-Chiang both took the stage at the TPS Annual Meeting, and both walked off with Oral Presentation awards. Congratulations!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2023-06",
+      "title": "Yen-Ting’s first research grant",
+      "zh": "賀　衍廷榮獲國科會112年度大專生研究計畫！",
+      "en": "Congratulations to Yen-Ting Liu on landing a 2023 College Student Research Scholarship from the NSTC. First project, first grant!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2023-08",
+      "title": "Carving hBN, straight onto the cover",
+      "zh": "賀　予強、信之、昇晉、秋華等人以微影雕刻六方氮化硼調控二維材料應變與層間激子的研究工作發表於 Nano Letters，並獲選為當期封面！",
+      "en": "Cover story! Yu-Chiang, Shin-Jr, Sheng-Chin and Chiu-Hua carve patterns into hexagonal boron nitride to bend and stretch 2D materials, putting strain and interlayer excitons under control anywhere on a chip. The work is published in Nano Letters and picked for the cover. Congratulations!",
+      "paper": {
+        "title": "Engineering the strain and interlayer excitons of 2D materials via lithographically engraved hexagonal boron nitride",
+        "authors": "Yu-Chiang Hsieh, Zhen-You Lin, Shin-Ji Fung, Wen-Shin Lu, Sheng-Chin Ho, Siang-Ping Hong, Sheng-Zhu Ho, Chiu-Hua Huang, Kenji Watanabe, Takashi Taniguchi, Yang-Hao Chan, Yi-Chun Chen, Chung-Lin Wu, Tse-Ming Chen",
+        "cite": "Nano Letters <b>23</b>, 7244–7251 (2023)",
+        "url": "https://doi.org/10.1021/acs.nanolett.3c01208"
+      },
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2023-nano-letters-cover.jpg",
+        "alt": "Nano Letters cover, 9 August 2023, showing glowing layered 2D materials draped over etched steps",
+        "small": true
+      }
+    },
+    {
+      "date": "2022-01",
+      "title": "Kondo meets spin–orbit",
+      "zh": "賀　Luke、哲維、健瑋、舜聰、世翔等人在近藤效應與自旋軌道耦合的研究工作發表於 Physical Review Letters，並獲選 PRL Editors' Suggestion 及 APS Physics 專文報導。",
+      "en": "Congratulations to Luke, Che-Wei, Chien-Wei, Shun-Tsung and Shih-Hsiang, whose work on how the Kondo effect and spin–orbit interactions play together is published in Physical Review Letters as an Editors’ Suggestion and Featured in Physics.",
+      "paper": {
+        "title": "Electrically controllable Kondo correlation in spin-orbit-coupled quantum point contacts",
+        "authors": "Luke W. Smith, Hong-Bin Chen, Che-Wei Chang, Chien-Wei Wu, Shun-Tsung Lo, Shih-Hsiang Chao, I. Farrer, H. E. Beere, J. P. Griffiths, G. A. C. Jones, D. A. Ritchie, Yueh-Nan Chen, and Tse-Ming Chen",
+        "cite": "Phys. Rev. Lett. <b>128</b>, 027701 (2022)",
+        "url": "https://link.aps.org/doi/10.1103/PhysRevLett.128.027701"
+      },
+      "links": [
+        {
+          "label": "Synopsis by Marric Stephens in Physics",
+          "url": "https://physics.aps.org/articles/v15/s3"
+        }
+      ],
+      "press": [],
+      "image": {
+        "src": "assets/news/2022-kondo-prl.jpg",
+        "alt": "Measured and calculated conductance maps side by side, showing matching crossing patterns",
+        "medium": true
+      }
+    },
+    {
+      "date": "2021-09",
+      "title": "Kuo-En wins the TSMC PhD Scholarship",
+      "zh": "賀　國恩榮獲台積電2021年博士獎學金",
+      "en": "Congratulations to Kuo-En on winning the TSMC PhD Scholarship.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2021-09",
+      "title": "Bon voyage to Copenhagen, Tsung-Lin!",
+      "zh": "祝福　宗霖到哥本哈根大學攻讀博士一切順利！",
+      "en": "Farewell to Tsung-Lin, who is starting his PhD at the Niels Bohr Institute, University of Copenhagen. Best of luck!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2021-03",
+      "title": "Corrugated graphene makes the headlines",
+      "zh": "賀　昇晉、予強、舜聰、海燕等人在人造結構石墨烯的研究工作獲國內外媒體大幅報導",
+      "en": "The corrugated graphene work by Sheng-Chin, Yu-Chiang, Shun-Tsung and Thi-Hai-Yen has been widely covered in the media.",
+      "paper": null,
+      "links": [],
+      "press": [
+        {
+          "text": "台灣團隊改變石墨烯結構 研究成果登國際頂尖期刊（中央社）",
+          "url": "https://www.cna.com.tw/news/ait/202103310377.aspx"
+        },
+        {
+          "text": "台灣團隊找出改變石墨烯結構的新技術，居然是用「半導體蝕刻」辦到的（科技報橘）",
+          "url": "https://techorange.com/2021/04/01/new-graphene-structure/"
+        },
+        {
+          "text": "跳脫百年框架引領量子黑科技 -- 台灣研究團隊雕塑石墨烯嶄新電子結構（科學人雜誌）",
+          "url": "https://sa.ylib.com/MagArticle.aspx?id=4974"
+        },
+        {
+          "text": "跳脫百年框架引領量子黑科技 -- 台灣研究團隊雕塑石墨烯嶄新電子結構（泛科學）",
+          "url": "https://pansci.asia/archives/317583"
+        },
+        {
+          "text": "成大團隊利用人造結構操控量子電子 登上國際期刊《自然電子》（成大快訊）",
+          "url": "https://news-secr.ncku.edu.tw/p/404-1037-219792.php"
+        },
+        {
+          "text": "Taiwanese university discovers groundbreaking technique driving quantum innovation (Taiwan News)",
+          "url": "https://www.taiwannews.com.tw/en/news/4171402"
+        },
+        {
+          "text": "還有許多其他新聞報導，族繁不及備載……"
+        }
+      ],
+      "image": null
+    },
+    {
+      "date": "2021-02",
+      "title": "Hall effects, no broken time-reversal needed",
+      "zh": "賀　昇晉、予強、舜聰、海燕等人在人造結構石墨烯的研究工作發表於 Nature Electronics",
+      "en": "Congratulations to Sheng-Chin, Yu-Chiang, Shun-Tsung and Thi-Hai-Yen, whose work on quantum transport in artificially corrugated graphene is published in Nature Electronics.",
+      "paper": {
+        "title": "Hall effects in artificially corrugated bilayer graphene without breaking time-reversal symmetry",
+        "authors": "Sheng-Chin Ho, Ching-Hao Chang, Yu-Chiang Hsieh, Shun-Tsung Lo, Botsz Huang, Thi-Hai-Yen Vu, Carmine Ortix & Tse-Ming Chen",
+        "cite": "Nature Electronics <b>4</b>, 116–125 (2021)",
+        "url": "https://doi.org/10.1038/s41928-021-00537-5"
+      },
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2021-corrugated-graphene.jpg",
+        "alt": "Diagram of corrugated bilayer graphene on a patterned substrate, with band-structure sketches for several 2D materials"
+      }
+    },
+    {
+      "date": "2020-12",
+      "title": "Best thesis: Kuo-En",
+      "zh": "賀　國恩榮獲2020台灣物理學會研究生優良論文獎",
+      "en": "Congratulations to Kuo-En on winning the Postgraduate Best Thesis Award from the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2020-12",
+      "title": "Kuo-En wins the Wu Chien-Siung Scholarship",
+      "zh": "賀　國恩榮獲2020台灣物理學會吳健雄獎學金",
+      "en": "Congratulations to Kuo-En on receiving the Wu Chien-Siung Scholarship from the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2020-10",
+      "title": "Sheng-Chin is off to Harvard",
+      "zh": "祝福　昇晉至哈佛大學擔任博士後研究員一切順利！",
+      "en": "Farewell to Sheng-Chin, who is joining Harvard University as a postdoctoral researcher. Best of luck!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2020-09",
+      "title": "New building, new lab. Home sweet home!",
+      "zh": "實驗室搬新家！！！",
+      "en": "We have moved into a brand-new building, and our lab with us.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2020-lab-move.jpg",
+        "alt": "Group members posing playfully among equipment in the new lab"
+      }
+    },
+    {
+      "date": "2020-02",
+      "title": "Best poster: Shin-Jr",
+      "zh": "賀　信之榮獲2020台灣物理年會壁報論文獎佳作",
+      "en": "Congratulations to Shin-Jr Fung on winning a Best Poster Award at the 2020 Annual Meeting of the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2020-02",
+      "title": "Best poster: Shih-Hsiang",
+      "zh": "賀　世翔榮獲2020台灣物理年會壁報論文獎佳作",
+      "en": "Congratulations to Shih-Hsiang (Jack) Chao on winning a Best Poster Award at the 2020 Annual Meeting of the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2020-02",
+      "title": "Best poster: Kuo-En",
+      "zh": "賀　國恩榮獲2020台灣物理年會壁報論文獎優勝",
+      "en": "Congratulations to Kuo-En Chang on winning a Best Poster Award at the 2020 Annual Meeting of the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2019-10",
+      "title": "Sheng-Chin wins a TSIA Semiconductor Award",
+      "zh": "賀　昇晉榮獲2019 TSIA半導體獎",
+      "en": "Congratulations to Sheng-Chin on winning a Semiconductor Award from the Taiwan Semiconductor Industry Association (TSIA).",
+      "paper": null,
+      "links": [],
+      "press": [
+        {
+          "text": "2019 TSIA年會暨半導體獎頒獎隆重登場",
+          "url": "https://www.tsia.org.tw/PageContent?pageID=141"
+        }
+      ],
+      "image": {
+        "src": "assets/news/2019-tsia.jpg",
+        "alt": "Award winners in suits lined up at the 2019 TSIA ceremony"
+      }
+    },
+    {
+      "date": "2019-02",
+      "title": "Shun-Tsung launches his own group",
+      "zh": "恭喜與祝福　舜聰至交大電子物理系任教並開創他自己的團隊！",
+      "en": "Farewell and congratulations to Shun-Tsung Lo, who is starting his own research group as an Assistant Professor in the Department of Electrophysics, National Chiao Tung University!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2019-01",
+      "title": "Best poster: I-Hsuan",
+      "zh": "賀　意璇榮獲2019台灣物理年會壁報論文獎佳作",
+      "en": "Congratulations to I-Hsuan Chang on winning a Best Poster Award at the 2019 Annual Meeting of the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-09",
+      "title": "Electrons line up in a zigzag",
+      "zh": "賀　昇晉、恆健、嘉華、舜聰等人在 Wigner 電子晶體的研究工作發表於 Physical Review Letters，並獲選 PRL Editors' Suggestion 及 APS Physics 專文報導。",
+      "en": "Congratulations to Sheng-Chin, Heng-Jian, Chia-Hua and Shun-Tsung, whose work on the zigzag Wigner crystal is published in Physical Review Letters as an Editors’ Suggestion and Featured in Physics.",
+      "paper": {
+        "title": "Imaging the zigzag Wigner crystal in confinement-tunable quantum wires",
+        "authors": "Sheng-Chin Ho, Heng-Jian Chang, Chia-Hua Chang, Shun-Tsung Lo, Graham Creeth, Sanjeev Kumar, Ian Farrer, David Ritchie, Jonathan Griffiths, Geraint Jones, Michael Pepper & Tse-Ming Chen",
+        "cite": "Phys. Rev. Lett. <b>121</b>, 106801 (2018)",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.121.106801"
+      },
+      "links": [
+        {
+          "label": "Synopsis by Michael Schirber in Physics",
+          "url": "https://physics.aps.org/synopsis-for/10.1103/PhysRevLett.121.106801"
+        }
+      ],
+      "press": [],
+      "image": {
+        "src": "assets/news/2018-wigner-crystal.jpg",
+        "alt": "Illustration of electrons arranged in a zigzag inside a curved quantum wire, with a scanning probe above",
+        "medium": true
+      }
+    },
+    {
+      "date": "2018-08",
+      "title": "An Einstein grant for Shun-Tsung",
+      "zh": "狂賀　舜聰榮獲科技部愛因斯坦培植計劃",
+      "en": "Big congratulations to Shun-Tsung on receiving an Einstein Program grant from the Ministry of Science and Technology!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-07",
+      "title": "A diode with no gate at all",
+      "zh": "賀　舜聰、昇晉及海燕參與之合作工作發表於 Nature Communications，研究無閘極單層 WSe<sub>2</sub> p-n 二極體。",
+      "en": "Shun-Tsung, Sheng-Chin and Thi-Hai-Yen contributed to a collaborative study, “A gate-free monolayer WSe<sub>2</sub> p-n diode”, published in Nature Communications.",
+      "paper": {
+        "title": "A gate-free monolayer WSe<sub>2</sub> p-n diode",
+        "authors": "Jhih-Wei Chen, Shun-Tsung Lo, Sheng-Chin Ho, Sheng-Shong Wong, Thi-Hai-Yen Vu, Xin-Quan Zhang, Yi-De Liu, Yu-You Chiou, Yu-Xun Chen, Jan-Chi Yang, Yi-Chun Chen, Ying-Hao Chu, Yi-Hsien Lee, Chung-Jen Chung, Tse-Ming Chen, Chia-Hao Chen & Chung-Lin Wu",
+        "cite": "Nature Communications <b>9</b>, 3143 (2018)",
+        "url": "https://www.nature.com/articles/s41467-018-05326-x"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-06",
+      "title": "Research scholarship for Shin-Jr",
+      "zh": "賀　信之榮獲科技部107年度大專生研究計畫",
+      "en": "Congratulations to Shin-Jr Fung on receiving a 2018 College Student Research Scholarship from the Ministry of Science and Technology.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-05",
+      "title": "First place, again, for Sheng-Chin",
+      "zh": "賀　昇晉榮獲2018張桐生文教基金會論文比賽研究生組第一名",
+      "en": "Congratulations to Sheng-Chin Ho on winning first place in the Graduate Student Thesis Competition run by the Tung Seng Chang Foundation of Culture and Education.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-05",
+      "title": "Two honorable mentions",
+      "zh": "賀　予強及信之分別榮獲2018張桐生文教基金會論文比賽研究生組及大學部組佳作",
+      "en": "Congratulations to Yu-Chiang Hsieh and Shin-Jr Fung on Honorable Mentions in the Tung Seng Chang Foundation’s thesis competitions, at graduate and undergraduate level respectively.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2018-01",
+      "title": "Best poster: Yu-Chiang",
+      "zh": "賀　予強同學榮獲2018台灣物理年會壁報論文獎優勝",
+      "en": "Congratulations to Yu-Chiang Hsieh on winning a Best Poster Award at the 2018 Annual Meeting of the Physical Society of Taiwan.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2017-07",
+      "title": "Pulling spins apart",
+      "zh": "賀　羅舜聰、陳錦宏、范儒鈞、張哲維等人在自旋分離及其量子同調動力操控的研究工作發表於 Nature Communications",
+      "en": "Congratulations to Shun-Tsung, Chin-Hung, Ju-Chun and Che-Wei, whose paper “Controlled spatial separation of spins and coherent dynamics in spin-orbit-coupled nanostructures” is published in Nature Communications.",
+      "paper": {
+        "title": "Controlled spatial separation of spins and coherent dynamics in spin-orbit-coupled nanostructures",
+        "authors": "Shun-Tsung Lo, Chin-Hung Chen, Ju-Chun Fan, L. W. Smith, G. L. Creeth, Che-Wei Chang, M. Pepper, J. P. Griffiths, I. Farrer, H. E. Beere, G. A. C. Jones, D. A. Ritchie & Tse-Ming Chen",
+        "cite": "Nature Communications <b>8</b>, 15997 (2017)",
+        "url": "https://doi.org/10.1038/ncomms15997"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2017-01",
+      "title": "Best poster: Hui-Ying",
+      "zh": "賀　蕭惠盈同學榮獲2017中華民國物理年會壁報論文獎佳作",
+      "en": "Congratulations to Hui-Ying Siao on winning a Best Poster Award at the 2017 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2017-01",
+      "title": "Best poster: Yu-Hao",
+      "zh": "賀　張彧豪同學榮獲2017中華民國物理年會壁報論文獎佳作",
+      "en": "Congratulations to Yu-Hao Chang on winning a Best Poster Award at the 2017 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2016-05",
+      "title": "Second place for Sheng-Chin’s thesis",
+      "zh": "賀　何昇晉同學榮獲2016張桐生文教基金會論文比賽研究生組第二名",
+      "en": "Congratulations to Sheng-Chin Ho on winning second place in the Graduate Student Thesis Competition run by the Tung Seng Chang Foundation of Culture and Education.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2015-02",
+      "title": "Our spin transistor goes viral",
+      "zh": "賀　莊博任、何昇晉的全電式自旋電晶體發明獲國內外媒體大幅報導",
+      "en": "The spin transistor by Pojen and Sheng-Chin made headlines in Taiwan and abroad.",
+      "paper": null,
+      "links": [],
+      "press": [
+        {
+          "text": "每天泡實驗室12小時 八年級生拚出頂尖研究（聯合報系）"
+        },
+        {
+          "text": "電晶體革命 成大研究躍國際期刊（聯合報系）"
+        },
+        {
+          "text": "運算速度提升千倍！成大推出革命性『自旋電晶體』（自由報系）",
+          "url": "https://3c.ltn.com.tw/news/16310"
+        },
+        {
+          "text": "6年級生帶8年級生 衝出一片天（人間福報）",
+          "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=388318"
+        },
+        {
+          "text": "NCKU Transnational Research Team Develops First All-Electric Spin Transistor (Reuters 路透社)"
+        },
+        {
+          "text": "還有許多其他新聞報導，族繁不及備載……"
+        }
+      ],
+      "image": {
+        "src": "assets/news/2015-spin-fet-press.png",
+        "alt": "Three researchers at the press conference announcing the all-electric spin transistor"
+      }
+    },
+    {
+      "date": "2015-01",
+      "title": "An all-electric spin transistor, on the cover",
+      "zh": "賀　莊博任、何昇晉、陳錦宏、范儒鈞等人的全電式自旋電晶體研究論文刊登於 Nature Nanotechnology，並獲期刊特別撰文報導及獲選為期刊封面研究之一",
+      "en": "Congratulations to Pojen, Sheng-Chin, Chin-Hung and Ju-Chun, whose spin transistor paper is published in Nature Nanotechnology, featured on the cover and highlighted in News &amp; Views.",
+      "paper": {
+        "title": "All-electric all-semiconductor spin field-effect transistor",
+        "authors": "Pojen Chuang, Sheng-Chin Ho, L. W. Smith, F. Sfigakis, M. Pepper, Chin-Hung Chen, Ju-Chun Fan, J. P. Griffiths, I. Farrer, H. E. Beere, G. A. C. Jones, D. A. Ritchie and T.-M. Chen",
+        "cite": "Nature Nanotechnology <b>10</b>, 35 (2015)",
+        "url": "http://www.nature.com/articles/nnano.2014.296"
+      },
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2015-nature-nano-cover.jpg",
+        "alt": "Cover of Nature Nanotechnology, January 2015",
+        "small": true
+      }
+    },
+    {
+      "date": "2015-01",
+      "title": "Best poster: Che-Wei",
+      "zh": "賀　張哲維同學榮獲2015中華民國物理年會壁報論文獎佳作",
+      "en": "Congratulations to Che-Wei Chang on winning a Best Poster Award at the 2015 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2014-05",
+      "title": "First place for Sheng-Chin’s thesis",
+      "zh": "賀　何昇晉同學榮獲2014張桐生文教基金會論文比賽研究生組第一名",
+      "en": "Congratulations to Sheng-Chin Ho on winning first place in the Graduate Student Thesis Competition run by the Tung Seng Chang Foundation of Culture and Education.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2014-05",
+      "title": "Research scholarship for Che-Wei",
+      "zh": "賀　張哲維同學榮獲科技部103年度大專生研究計畫",
+      "en": "Congratulations to Che-Wei Chang on receiving a 2014 College Student Research Scholarship from the Ministry of Science and Technology.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2014-01",
+      "title": "Best poster: Chin-Hung",
+      "zh": "賀　陳錦宏同學榮獲2014中華民國物理年會壁報論文獎佳作",
+      "en": "Congratulations to Chin-Hung Chen on winning a Best Poster Award at the 2014 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2013-01",
+      "title": "Best poster: Sheng-Chin",
+      "zh": "賀　何昇晉同學榮獲2013中華民國物理年會壁報論文獎優勝",
+      "en": "Congratulations to Sheng-Chin Ho on winning a Best Poster Award at the 2013 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2013-01",
+      "title": "Best poster: Yu-Chih",
+      "zh": "賀　蘇昱誌同學榮獲2013中華民國物理年會壁報論文獎佳作",
+      "en": "Congratulations to Yu-Chih Su on winning a Best Poster Award at the 2013 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2012-10",
+      "title": "Spin currents, all electrical",
+      "zh": "我們以一維導體全電式注入與偵測自旋極化電流的研究工作發表於 Physical Review Letters",
+      "en": "Our paper on injecting and detecting spin-polarized currents purely by electrical means, using one-dimensional conductors, is published in Physical Review Letters.",
+      "paper": {
+        "title": "All-electrical injection and detection of a spin-polarized current using 1D conductors",
+        "authors": "T.-M. Chen, M. Pepper, I. Farrer, G. A. C. Jones, and D. A. Ritchie",
+        "cite": "Phys. Rev. Lett. <b>109</b>, 177202 (2012)",
+        "url": "http://link.aps.org/doi/10.1103/PhysRevLett.109.177202"
+      },
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2012-01",
+      "title": "Best poster: Chun-Chin",
+      "zh": "賀　鄭鈞之同學榮獲2012中華民國物理年會壁報論文獎優勝",
+      "en": "Congratulations to Chun-Chin Cheng on winning a Best Poster Award at the 2012 Chinese Physics Society Annual Meeting.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2010-09",
+      "title": "It all begins: the Nanoelectronics Lab opens",
+      "zh": "奈米電子實驗室成立",
+      "en": "Tse-Ming Chen founds the Nanoelectronics Lab at National Cheng Kung University.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2023-10",
+      "title": "Yu-Chiang aces the Grand Review",
+      "zh": "賀　予強榮獲112年度 Grand Review 博士生暨博士後研究學術競賽博士生傑出獎！",
+      "en": "Congratulations to Yu-Chiang, who won an Outstanding Award in the PhD category of NCKU’s 2023 Grand Review, the research competition for PhD students and postdocs.",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2026-06",
+      "title": "Hao-Chien joins the scholarship club",
+      "zh": "賀　昊謙榮獲國科會115年度大專生研究計畫！",
+      "en": "Congratulations to Hao-Chien Chiang on winning a 2026 College Student Research Scholarship from the NSTC, following in Yen-Ting’s footsteps!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2026-11",
+      "title": "Poster power: Bo-Nian",
+      "zh": "賀　柏年榮獲理學院學生研究成果展佳作！",
+      "en": "Research Day comes round again, and this time Bo-Nian’s poster earns an Honorable Mention. Congratulations!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2025-11",
+      "title": "Three posters, three prizes",
+      "zh": "賀　玥彤、衍廷榮獲理學院學生研究成果展傑出獎；世翔榮獲優等獎！",
+      "en": "Three of us put up posters at Research Day, and three prizes came home: Outstanding Awards for Yueh-Tung and Yen-Ting, and an Excellence Award for Shih-Hsiang. Congratulations!",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": null
+    },
+    {
+      "date": "2026-10",
+      "title": "The gang’s all back!",
+      "zh": "老朋友從日本、丹麥回家！是時候來開趴！聽說是謝師宴 🤣",
+      "en": "Old friends are back from Japan and Denmark! Let’s party! 🎉",
+      "paper": null,
+      "links": [],
+      "press": [],
+      "image": {
+        "src": "assets/news/2026-reunion.jpg",
+        "alt": "The group, old friends included, posing outside a brick-walled restaurant at night"
+      }
+    }
+  ]
+}

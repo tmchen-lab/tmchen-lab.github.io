@@ -1,0 +1,402 @@
+{
+  "pi": {
+    "name": "Tse-Ming Chen",
+    "zh": "陳則銘",
+    "title": "Distinguished Professor, National Cheng Kung University",
+    "photo": "assets/people/crop/tse-ming-chen-2023.jpg",
+    "email": "tmchen@phys.ncku.edu.tw",
+    "phone": "+886-6-2757575 ext. 65240",
+    "bio": [
+      "Tse-Ming Chen is a Professor of Physics at National Cheng Kung University (NCKU) and the co-founder and former Director of QFort. He received his Ph.D. from the University of Cambridge and continued his research at the Cavendish Laboratory before returning to Taiwan in 2010.",
+      "As an experimental physicist, he is fascinated by how electrons behave in quantum materials and integrated devices, and how their remarkable quantum properties can be harnessed to create new functionalities. Over the past two decades, his curiosity has led him from mesoscopic physics and spintronics to two-dimensional quantum materials, quantum electronics, and superconducting quantum systems. He enjoys bringing together novel materials, creative nanoarchitecture and device designs, and advanced experimental techniques to uncover new physics and explore new possibilities for quantum technologies.",
+      "His research has been recognized with several honors, including two Outstanding Research Awards, the Kwoh-Ting Li Honorary Scholar Award, the Ta-You Wu Memorial Award, and the Academia Sinica Research Award for Junior Research Investigators. Beyond research, he enjoys connecting people and fostering scientific exchange across disciplines and borders. He currently serves as Vice Chair of the Division of Condensed Matter Physics of the Association of Asia Pacific Physical Societies (AAPPS-DCMP)."
+    ]
+  },
+  "members": [
+    {
+      "name": "Jekyll Chung, PhD",
+      "zh": "鍾崇仁",
+      "category": "scientist",
+      "role": "",
+      "photo": "assets/people/2026/jekyll-chung.jpg"
+    },
+    {
+      "name": "Dai-Rong Tsai",
+      "zh": "蔡岱融",
+      "category": "staff",
+      "role": "Research Assistant",
+      "photo": "assets/people/2026/dai-rong-tsai.jpg"
+    },
+    {
+      "name": "Kuo-Feng Chiu",
+      "zh": "邱國鋒",
+      "category": "phd",
+      "role": "",
+      "photo": "assets/people/2026/kuo-feng-chiu.jpg"
+    },
+    {
+      "name": "Bo-Nian Chen",
+      "zh": "陳柏年",
+      "category": "phd",
+      "role": "",
+      "photo": "assets/people/2026/bo-nian-chen.jpg"
+    },
+    {
+      "name": "Yen-Ting Liu",
+      "zh": "劉衍廷",
+      "category": "phd",
+      "role": "",
+      "photo": "assets/people/2026/yen-ting-liu.jpg"
+    },
+    {
+      "name": "Tsung-Han Wu",
+      "zh": "吳宗翰",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/tsung-han-wu.jpg"
+    },
+    {
+      "name": "Hung-Wei Chu",
+      "zh": "朱鴻維",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/hung-wei-chu.jpg"
+    },
+    {
+      "name": "Huan-Yu Hsu",
+      "zh": "許桓瑜",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/huan-yu-hsu.jpg"
+    },
+    {
+      "name": "Wei-Jin Huang",
+      "zh": "黃煒晉",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/wei-jin-huang.jpg"
+    },
+    {
+      "name": "Tzu-Yung Liu",
+      "zh": "劉子雍",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/tzu-yung-liu.jpg"
+    },
+    {
+      "name": "Ruei-Chian Weng",
+      "zh": "翁瑞謙",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/ruei-chian-weng.jpg"
+    },
+    {
+      "name": "Yi-Hung Chiu",
+      "zh": "邱藝鋐",
+      "category": "master",
+      "role": "",
+      "photo": "assets/people/2026/yi-hung-chiu.jpg"
+    },
+    {
+      "name": "Jyun-Lin Chen",
+      "zh": "陳俊霖",
+      "category": "undergrad",
+      "role": "",
+      "photo": "assets/people/2026/jyun-lin-chen.jpg"
+    },
+    {
+      "name": "Hao-Chien Chiang",
+      "zh": "江昊謙",
+      "category": "undergrad",
+      "role": "",
+      "photo": "assets/people/2026/hao-chien-chiang.jpg"
+    },
+    {
+      "name": "Xueyu Tu",
+      "zh": "杜學宇",
+      "category": "undergrad",
+      "role": "",
+      "photo": "assets/people/2026/xueyu-tu.jpg"
+    },
+    {
+      "name": "Wei-Chen Huang",
+      "zh": "黃暐宸",
+      "category": "undergrad",
+      "role": "",
+      "photo": "assets/people/2026/wei-chen-huang.jpg"
+    },
+    {
+      "name": "Ying-Mei Yang",
+      "zh": "楊穎枚",
+      "category": "engineer",
+      "role": "",
+      "photo": "assets/people/2026/ying-mei-yang.jpg"
+    },
+    {
+      "name": "Li-Ying Chen",
+      "zh": "陳俐瑩",
+      "category": "engineer",
+      "role": "",
+      "photo": "assets/people/2026/li-ying-chen.jpg"
+    }
+  ],
+  "alumni_senior": [
+    {
+      "name": "Shun-Tsung Lo",
+      "zh": "羅舜聰",
+      "period": "PhD (visiting) &amp; Postdoc 2011–2019",
+      "first": "Assistant Professor at National Chiao Tung University",
+      "now": "Associate Professor at National Yang Ming Chiao Tung University"
+    },
+    {
+      "name": "Sheng-Chin Ho",
+      "zh": "何昇晉",
+      "period": "MSc, PhD &amp; Postdoc 2011–2020",
+      "first": "Postdoc at Harvard University, USA",
+      "now": "Research Scientist at IBM T. J. Watson Research Center, USA"
+    },
+    {
+      "name": "Yu-Chiang Hsieh",
+      "zh": "謝予強",
+      "period": "MSc, PhD & Postdoc 2016–2025",
+      "first": "Postdoc at RIKEN, Japan",
+      "now": ""
+    },
+    {
+      "name": "Luke Smith",
+      "zh": "",
+      "period": "Postdoc 2017–2018",
+      "first": "Postdoc at University of Cambridge, UK",
+      "now": "Assistant Professor at National Cheng Kung University"
+    },
+    {
+      "name": "Kuo-En (Gina) Chang",
+      "zh": "張國恩",
+      "period": "MSc & PhD 2018–2026",
+      "first": "TSMC",
+      "now": ""
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Chun-Chih Cheng",
+      "zh": "鄭鈞之",
+      "period": "MSc 2010–2012"
+    },
+    {
+      "name": "Stanley Su",
+      "zh": "蘇昱誌",
+      "period": "MSc 2011–2013"
+    },
+    {
+      "name": "Hsiang-Feng Sun",
+      "zh": "孫祥峰",
+      "period": "MSc 2011–2013"
+    },
+    {
+      "name": "Pojen Chuang",
+      "zh": "莊博任",
+      "period": "MSc 2011–2013"
+    },
+    {
+      "name": "Tzu-Chi Hsieh",
+      "zh": "謝子祺",
+      "period": "Undergraduate 2012–2013"
+    },
+    {
+      "name": "Pei-Hsuan Wu",
+      "zh": "吳佩璇",
+      "period": "Undergraduate 2012–2013"
+    },
+    {
+      "name": "Chin-Hung Chen",
+      "zh": "陳錦宏",
+      "period": "MSc 2012–2014"
+    },
+    {
+      "name": "Michael Fan",
+      "zh": "范儒鈞",
+      "period": "MSc 2012–2014"
+    },
+    {
+      "name": "Ke-Li Wu",
+      "zh": "吳可勵",
+      "period": "Undergraduate 2013–2014"
+    },
+    {
+      "name": "Chang-Zhi Xu",
+      "zh": "許昶誌",
+      "period": "Undergraduate 2013–2014"
+    },
+    {
+      "name": "Heng-Chien Chang",
+      "zh": "張恆健",
+      "period": "MSc 2013–2015"
+    },
+    {
+      "name": "Chia-Hua Chang",
+      "zh": "張嘉華",
+      "period": "MSc 2013–2015"
+    },
+    {
+      "name": "Kenneth Chen",
+      "zh": "陳谷宇",
+      "period": "MSc 2013–2015"
+    },
+    {
+      "name": "Samuel Cheng",
+      "zh": "鄭敬亞",
+      "period": "MSc 2013–2015"
+    },
+    {
+      "name": "Ho Lee",
+      "zh": "李鶴",
+      "period": "Undergraduate 2014–2015"
+    },
+    {
+      "name": "Che-Wei Chang",
+      "zh": "張哲維",
+      "period": "Undergraduate &amp; MSc 2013–2016"
+    },
+    {
+      "name": "Chien-Wei Wu",
+      "zh": "吳健瑋",
+      "period": "MSc 2014–2016"
+    },
+    {
+      "name": "Yu-Hao Chang",
+      "zh": "張彧豪",
+      "period": "MSc 2015–2017"
+    },
+    {
+      "name": "Yi-Ting Chou",
+      "zh": "周奕廷",
+      "period": "MSc 2015–2017"
+    },
+    {
+      "name": "Hui-Ying Siao",
+      "zh": "蕭惠盈",
+      "period": "MSc 2015–2017"
+    },
+    {
+      "name": "Ming-Wei Chen",
+      "zh": "陳銘緯",
+      "period": "MSc 2016–2018"
+    },
+    {
+      "name": "Ya-Hsiun Tsai",
+      "zh": "蔡雅璿",
+      "period": "MSc 2016–2018"
+    },
+    {
+      "name": "Che-Cheng Wang",
+      "zh": "王哲章",
+      "period": "MSc 2016–2018"
+    },
+    {
+      "name": "Vu Thi Hai Yen",
+      "zh": "武海燕",
+      "period": "Research Engineer 2016–2018"
+    },
+    {
+      "name": "I-Hsuan Chang",
+      "zh": "張意璇",
+      "period": "MSc 2017–2019"
+    },
+    {
+      "name": "Pei-Heng Wu",
+      "zh": "吳沛恆",
+      "period": "MSc 2017–2019"
+    },
+    {
+      "name": "Chun-Hao Chang",
+      "zh": "張君豪",
+      "period": "MSc &amp; RA 2017–2020"
+    },
+    {
+      "name": "Huai-Min Chiang",
+      "zh": "姜懷民",
+      "period": "MSc 2018–2020"
+    },
+    {
+      "name": "Sing-Ji Fung",
+      "zh": "馮信之",
+      "period": "Undergraduate, MSc &amp; RA 2017–2021"
+    },
+    {
+      "name": "Kuan-Hung Lin",
+      "zh": "林冠宏",
+      "period": "MSc 2019–2021"
+    },
+    {
+      "name": "Yu-Hsuan Lin",
+      "zh": "林雨璇",
+      "period": "MSc 2019–2021"
+    },
+    {
+      "name": "Chiu-Hua Huang",
+      "zh": "黃秋華",
+      "period": "R&amp;D Engineer 2019–2021"
+    },
+    {
+      "name": "Tsung-Lin Chung",
+      "zh": "鍾宗霖",
+      "period": "Research Assistant 2020–2021"
+    },
+    {
+      "name": "Jun-Sheng Wu",
+      "zh": "吳俊陞",
+      "period": "MSc &amp; RA 2018–2022"
+    },
+    {
+      "name": "Li-An Wen",
+      "zh": "温禮銨",
+      "period": "Undergraduate &amp; MSc 2019–2022"
+    },
+    {
+      "name": "Chia-Cheng Hsu",
+      "zh": "許家誠",
+      "period": "MSc 2020–2022"
+    },
+    {
+      "name": "Kuang-Lin Chen",
+      "zh": "陳光臨",
+      "period": "Undergraduate &amp; MSc 2021–2024"
+    },
+    {
+      "name": "Molly Kao",
+      "zh": "高慶樺",
+      "period": "R&amp;D Engineer 2022–2024"
+    },
+    {
+      "name": "Ru-Long Gou",
+      "zh": "芶儒龍",
+      "period": "MSc &amp; RA 2022–2025"
+    },
+    {
+      "name": "Hao-Chun Chen",
+      "zh": "陳昊鈞",
+      "period": "Undergraduate &amp; MSc 2022–2025"
+    },
+    {
+      "name": "Ting-Han Lin",
+      "zh": "林廷翰",
+      "period": "Undergraduate 2024–2025"
+    },
+    {
+      "name": "Bing-Ying Li",
+      "zh": "李秉穎",
+      "period": "Undergraduate 2024–2025"
+    },
+    {
+      "name": "Jiun-Pei Lin",
+      "zh": "林雋沛",
+      "period": "Undergraduate &amp; MSc 2023–2026"
+    },
+    {
+      "name": "Yueh-Tung Lin",
+      "zh": "林玥彤",
+      "period": "Undergraduate &amp; MSc 2023–2026"
+    }
+  ]
+}

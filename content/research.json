@@ -1,0 +1,131 @@
+{
+  "intro": "We play with electrons, ask big questions, and see what cool things we can make them do.",
+  "themes": [
+    {
+      "group": "quantum-matter",
+      "id": "strain",
+      "title": "Straintronics: engineering novel quantum phases",
+      "art": "assets/research/strain-landscape.jpg",
+      "caption": "Graphene conforming to a nanohole etched in hBN (bottom), and the pseudo-magnetic field this strain creates for its electrons (top). The ellipses zoom in on the stretched lattice near the hole edge; the circle shows unstrained graphene.",
+      "body": [
+        "Can we create new quantum states simply by deforming a material? Atomically thin materials are remarkably flexible, making strain a powerful tool for engineering their electronic properties. Rather than relying on mechanical stretching, bending, or nanostructures formed during material growth, we pioneered a lithography-based approach to strain engineering. Using a unique etching technique, we create nanoscale patterns in hBN while keeping the etched surfaces atomically smooth. As two-dimensional materials conform to these designed landscapes, we gain control not only over the magnitude of strain but also over its spatial distribution and symmetry.",
+        "By designing how the atomic lattice deforms, we can reshape how electrons move, interact, and organize themselves. Our research explores the rich physics that emerges from these artificially engineered landscapes, from unconventional Hall effects and tunable excitons to frustrated magnetism in otherwise nonmagnetic graphene. The ability to design strain patterns opens new possibilities for creating quantum states and functionalities that do not naturally exist in the original materials."
+      ],
+      "refs": [
+        {
+          "text": "Hall effects in artificially corrugated bilayer graphene without breaking time-reversal symmetry",
+          "cite": "Sheng-Chin Ho, Ching-Hao Chang et al., Nature Electronics <b>4</b>, 116–125 (2021).",
+          "url": "https://doi.org/10.1038/s41928-021-00537-5"
+        },
+        {
+          "text": "Engineering the strain and interlayer excitons of 2D materials via lithographically engraved hexagonal boron nitride",
+          "cite": "Yu-Chiang Hsieh et al., Nano Letters <b>23</b>, 7244–7251 (2023).<br>On the Cover.",
+          "url": "https://doi.org/10.1021/acs.nanolett.3c01208"
+        },
+        {
+          "text": "Emergent frustrated magnetism in strain-patterned graphene",
+          "cite": "Yu-Chiang Hsieh et al., arXiv:2609.31581 (2026).",
+          "url": "https://arxiv.org/abs/2609.31581"
+        }
+      ]
+    },
+    {
+      "group": "quantum-matter",
+      "id": "moire",
+      "title": "Twistronics at the quasicrystal–moiré crossover",
+      "art": "assets/research/quasicrystal-moire.jpg",
+      "caption": "Twisting away from 30°, the twelvefold quasicrystal gradually turns into a moiré lattice (top). In momentum space (bottom), Umklapp scattering creates Dirac-cone replicas from the two layers, which drift together as the moiré order emerges.",
+      "body": [
+        "What happens when two atomically thin sheets of carbon are stacked and rotated relative to each other? Near the magic angle of 1.1°, twisted bilayer graphene can host remarkable quantum phases, including superconductivity and Chern magnetism. At much larger twist angles, however, the two layers generally behave electronically as independent sheets. Even at 30°, where graphene forms a beautiful twelvefold-symmetric quasicrystal, strong electronic hybridization occurs predominantly at high energies, leaving the low-energy electronic properties largely unaffected.",
+        "What if we twist slightly away from 30°? The atomic arrangement enters a largely unexplored regime between two distinct forms of structural order: the repeating patterns of a moiré lattice and the intricate, ordered yet nonrepeating patterns of a quasicrystal. By combining atomic-resolution imaging, electrical measurements, and theoretical calculations, we explore how this crossover reshapes the electronic properties of graphene and opens new possibilities for engineering quantum matter through twistronics."
+      ],
+      "refs": [
+        {
+          "text": "Electronic reconstruction at the quasicrystal-moiré crossover in twisted bilayer graphene",
+          "cite": "Kuo-En Chang et al., Phys. Rev. Lett. <b>137</b>, 076301 (2026).<br>Editors’ Suggestion; On the Cover.",
+          "url": "https://doi.org/10.1103/jmsx-2g8l"
+        }
+      ]
+    },
+    {
+      "group": "semiconductor",
+      "id": "wigner",
+      "title": "Correlated electrons in one dimension",
+      "art": "assets/research/correlated-1d.jpg",
+      "caption": "Interacting electron spins in a one-dimensional channel, read out by an on-chip spin detector.",
+      "body": [
+        "A crystal need not be made of atoms. At sufficiently low densities, where Coulomb repulsion dominates over kinetic energy, electrons can arrange themselves into a regular lattice, forming what is known as a Wigner crystal. Eugene Wigner predicted this state of matter in 1934, but it has proved notoriously difficult to observe, particularly in one-dimensional systems. We have developed a device architecture that combines real-space charge and spin detection with conductance measurements, allowing us to reveal this elusive Wigner-like phase and its spin properties in 1D quantum wires. Such quantum spin chains are of fundamental interest and could also serve as mediators between distant qubits.",
+        "A second long-standing puzzle in one-dimensional electronics concerns the Kondo effect. The effect has traditionally been associated with correlations between a localized spin and the surrounding conduction electrons, yet its signatures have also been observed in quantum point contacts: open 1D channels that contain no obvious localized magnetic moment. We explore how Kondo correlations can be controlled electrically through spin–orbit coupling, and how an on-chip electronic cavity can act as a quantum sensor of the underlying spin states. These studies address a fundamental question: what gives rise to local magnetic moments and Kondo correlations in a ballistic one-dimensional conductor?"
+      ],
+      "refs": [
+        {
+          "text": "Imaging the zigzag Wigner crystal in confinement-tunable quantum wires",
+          "cite": "Sheng-Chin Ho et al., Phys. Rev. Lett. <b>121</b>, 106801 (2018).<br>Featured in Physics; Editors’ Suggestion.",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.121.106801"
+        },
+        {
+          "text": "Electrically controllable Kondo correlation in spin-orbit-coupled quantum point contacts",
+          "cite": "Luke W. Smith et al., Phys. Rev. Lett. <b>128</b>, 027701 (2022).<br>Featured in Physics; Editors’ Suggestion.",
+          "url": "https://link.aps.org/doi/10.1103/PhysRevLett.128.027701"
+        },
+        {
+          "text": "On-chip quantum sensing of Kondo spins in a high-mobility quasi-one-dimensional nanoconstriction",
+          "cite": "Shun-Tsung Lo et al., Nano Letters <b>25</b>, 7740–7747 (2025).",
+          "url": "https://doi.org/10.1021/acs.nanolett.5c00560"
+        }
+      ]
+    },
+    {
+      "group": "semiconductor",
+      "id": "spin",
+      "title": "All-electric spin transistors and beyond",
+      "art": "assets/research/spin-transistor.jpg",
+      "caption": "The all-electric spin field-effect transistor.",
+      "body": [
+        "Electrons carry more than electric charge. They also have a quantum property called spin, which offers another way to encode and process information and could lead to faster, more energy-efficient devices. In 1990, Datta and Das proposed a spin field-effect transistor in which a gate voltage controls the orientation of electron spins. For nearly a quarter of a century, however, building a working spin transistor remained an outstanding challenge.",
+        "We realized the first all-electric, all-semiconductor spin field-effect transistor, using two quantum point contacts (QPCs) to inject and detect electron spins. Using QPCs instead of conventional ferromagnetic contacts avoids the conductivity-mismatch problem and gives nearly 100% spin injection and detection efficiency. A gate between the injector and detector tunes the Rashba spin–orbit coupling, which controls how the spins precess as they travel. This produces the conductance oscillations that Datta and Das predicted, without any magnetic materials or external magnetic fields. We later extended this concept to spatially separate electrons with opposite spins and to manipulate and probe their coherent spin dynamics at the same time. These device architectures open new possibilities for integrated spin-based electronics and quantum information processing."
+      ],
+      "refs": [
+        {
+          "text": "All-electric all-semiconductor spin field-effect transistor",
+          "cite": "Pojen Chuang, Sheng-Chin Ho et al., Nature Nanotechnology <b>10</b>, 35 (2015).",
+          "url": "http://www.nature.com/articles/nnano.2014.296"
+        },
+        {
+          "text": "Controlled spatial separation of spins and coherent dynamics in spin-orbit-coupled nanostructures",
+          "cite": "Shun-Tsung Lo et al., Nature Communications <b>8</b>, 15997 (2017).",
+          "url": "https://doi.org/10.1038/ncomms15997"
+        }
+      ]
+    },
+    {
+      "group": "superconducting",
+      "id": "qubits",
+      "title": "Trusting imperfect quantum hardware",
+      "art": "assets/art/ellipsoid.svg",
+      "caption": "A quantum memory pictured as an ellipsoid inside the Bloch sphere.",
+      "body": [
+        "We’ve recently started building our own superconducting-qubit hardware. Rather than racing for more qubits, we’re looking for new, and sometimes unconventional, ways to design and use them. We explore new circuits and device architectures, and we use our hardware as testbeds for fundamental questions in quantum physics and as a playground for ideas that could speed up quantum computing itself, from better ways to check how quantum hardware really behaves to smarter, AI-assisted ways of controlling qubits.",
+        "Our first question: can the hardware be trusted to remember? A quantum network needs memories that store qubits without destroying their entanglement. But real hardware is never perfect, and the same flaws can fool the tests meant to check it. We have shown how to certify a quantum memory without trusting every part of the hardware. The method is robust to errors in preparing the qubit states, and it can even reveal hidden memory effects and how noise wears the memory down. It’s early days, so stay tuned!"
+      ],
+      "refs": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "quantum-matter",
+      "title": "Quantum Matter by Design",
+      "intro": "Stack, twist, strain! Atomically thin crystals allow us to build quantum matter layer by layer, engineer their atomic landscapes, and create new quantum states by design."
+    },
+    {
+      "id": "semiconductor",
+      "title": "Semiconductor Quantum Electronics",
+      "intro": "Our first decade of research focused on steering electrons and their spins inside semiconductor integrated quantum devices. The insights, techniques, and expertise developed along the way continue to shape our exploration of new quantum systems."
+    },
+    {
+      "id": "superconducting",
+      "title": "Superconducting Quantum Circuits",
+      "intro": "Superconducting circuits behave like artificial atoms that we can design, wire up and control. Here we ask what else they can do."
+    }
+  ]
+}

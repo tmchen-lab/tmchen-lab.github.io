@@ -1,0 +1,454 @@
+{
+  "articles": [
+    {
+      "year": 2026,
+      "title": "Emergent frustrated magnetism in strain-patterned graphene",
+      "authors": "Yu-Chiang Hsieh, Wen-Han Kao, Christophe De Beule, Sheng-Zhu Ho, Ru-Long Gou, Bo-Nian Chen, Kuan-Yu Chou, Kuo-En Chang, Chin-Chia Chang, Ying-Mei Yang, Ching-Hua Kao, Hao-Chien Chiang, Jyun-Lin Chen, Sheng-Chin Ho, Kenji Watanabe, Takashi Taniguchi, Ming-Hao Liu, Ching-Hao Chang, Yi-Chun Chen*, Ying-Jer Kao*, and Tse-Ming Chen*",
+      "journal": "arXiv",
+      "vol": "",
+      "pages": "2609.31581",
+      "url": "https://arxiv.org/abs/2609.31581",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2026,
+      "title": "Quantum geometry in condensed matter: fundamentals and applications",
+      "authors": "Arpit Arora*, Joel I.-J. Wang*, and Tse-Ming Chen*",
+      "journal": "Appl. Phys. Lett.",
+      "vol": "129",
+      "pages": "130401",
+      "url": "https://doi.org/10.1063/5.0354797",
+      "tags": [
+        "Invited Editorial"
+      ],
+      "also": []
+    },
+    {
+      "year": 2026,
+      "title": "Electronic reconstruction at the quasicrystal-moiré crossover in twisted bilayer graphene",
+      "authors": "Kuo-En Chang, Aitor Garcia-Ruiz, Ta-Lei Chou, Yen-Ting Liu, Sheng-Chin Ho, Yu-Chiang Hsieh, Ching-Hua Kao, Chiu-Hua Huang, Ying-Mei Yang, Kenji Watanabe, Takashi Taniguchi, Ming-Wen Chu, Ming-Hao Liu*, and Tse-Ming Chen*",
+      "journal": "Phys. Rev. Lett.",
+      "vol": "137",
+      "pages": "076301",
+      "url": "https://doi.org/10.1103/jmsx-2g8l",
+      "tags": [
+        "Editors’ Suggestion",
+        "On the Cover"
+      ],
+      "also": []
+    },
+    {
+      "year": 2026,
+      "title": "Engineering Dirac cones in graphene for efficient iodide catalysis: insights by nanoscale electrochemistry",
+      "authors": "Yang-Sheng Lu, Kuo-En Chang, Ta-Lei Chou, Aitor Garcia-Ruiz, Ting-Han Lin, Yen-Ting Liu, Akichika Kumatani, Ming-Hao Liu, Kenji Watanabe, Takashi Taniguchi, Ming-Wen Chu, Tse-Ming Chen*, Chun-Wei Chen*, Shao-Sian Li*",
+      "journal": "Advanced Science",
+      "vol": "13",
+      "pages": "e76835",
+      "url": "https://doi.org/10.1002/advs.76835",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2026,
+      "title": "Ultra-low power CMOS logic and photodetection in WSe<sub>2</sub> semiconductors by selective area plasma doping",
+      "authors": "Jheng-Jie Lin, He-Yu Chen, Sheng-Zhu Ho, Xiaofan Lin, Greg Chu, Faris Abualnaja, Zhen-You Lin, Yu-Chiang Hsieh, Kuo-En Chang, Chung-Lin Wu, Kenji Watanabe, Takashi Taniguchi, Yi-Chun Chen, Tse-Ming Chen, Jack A. Alexander-Webber* & Luke W. Smith*",
+      "journal": "ACS Appl. Mater. Interfaces",
+      "vol": "18",
+      "pages": "36187–36196",
+      "url": "https://doi.org/10.1021/acsami.6c04479",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2026,
+      "title": "Crafting moiré superlattices in twisted complex oxide–transition metal dichalcogenide heterostructures",
+      "authors": "Rahul, Puneet Kaur, Jia-Yuan Sun, Jun-Ding Zheng, Shih-Chieh Lin, Yi-De Liou, Chia-Chun Wei, Shih-Chao Chang, Yu-Chen Liu, Ru-Long Gou, Ting-Hua Lu, Yann-Wen Lan, Tse-Ming Chen, Yi-Chun Chen, Yung-Chang Lin, Kazu Suenaga, Chun-Gang Duan*, Wei-Ting Hsu*, Chih-Wei Luo* & Jan-Chi Yang*",
+      "journal": "Nature Communications",
+      "vol": "17",
+      "pages": "3025",
+      "url": "https://doi.org/10.1038/s41467-026-69773-7",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2025,
+      "title": "Forecasting silicon superconducting properties with CMOS-compatible processes at room temperature",
+      "authors": "Aditya Sharma, Kuo-Feng Chiu, Mi Chiu, Dai-Rong Tsai, Shun-Tsung Lo, Cheng-Yu Ma, Tse-Ming Chen, Nick Chiang, Chun-Jung Su, Kuo-Hsing Kao*",
+      "journal": "ACS Appl. Electron. Mater.",
+      "vol": "7",
+      "pages": "9408–9414",
+      "url": "https://doi.org/10.1021/acsaelm.5c01449",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2025,
+      "title": "On-chip quantum sensing of Kondo spins in a high-mobility quasi-one-dimensional nanoconstriction",
+      "authors": "Shun-Tsung Lo*, Che-Cheng Wang, Sheng-Chin Ho, Jun-Hao Chang, Ming-Wei Chen, G. L. Creeth, L. W. Smith, Shih-Hsiang Chao, Yu-Chiang Hsieh, Pei-Tzu Wu, Yi-Cheng Wu, Chi-Te Liang, M. Pepper, J. P. Griffiths, I. Farrer, G. A. C. Jones, D. A. Ritchie, and Tse-Ming Chen*",
+      "journal": "Nano Letters",
+      "vol": "25",
+      "pages": "7740–7747",
+      "url": "https://doi.org/10.1021/acs.nanolett.5c00560",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2025,
+      "title": "Epitaxial ferroelectric hexagonal boron nitride grown on graphene",
+      "authors": "Sheng-Shong Wong, Zhen-You Lin, Sheng-Zhu Ho, Chih-En Hsu, Ping-Hung Li, Ching-Yu Chen, Yen-Fu Huang, Kuo-En Chang, Yu-Chiang Hsieh, Chia-Hao Chen, Ming-Hao Lee, Ming-Wen Chu, Kuang-I Lin, Tse-Ming Chen, Yi-Chun Chen*, Hung-Chung Hsueh*, Cheng-Maw Cheng*, Chung-Lin Wu*",
+      "journal": "Advanced Materials",
+      "vol": "37",
+      "pages": "2414442",
+      "url": "https://doi.org/10.1002/adma.202414442",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2024,
+      "title": "Locally doped transferred contacts for WSe<sub>2</sub> transistors",
+      "authors": "He-Yu Chen, Jheng-Jie Lin, Sheng-Shong Wong, Zhen-You Lin, Yu-Chiang Hsieh, Kuo-En Chang, Chung-Lin Wu, Kenji Watanabe, Takashi Taniguchi, Tse-Ming Chen, Luke W Smith*",
+      "journal": "ACS Appl. Electron. Mater.",
+      "vol": "6",
+      "pages": "8319–8327",
+      "url": "https://doi.org/10.1021/acsaelm.4c01574",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2024,
+      "title": "On-demand higher-harmonic generation through nonlinear Hall effects in curved nanomembranes",
+      "authors": "Botsz Huang, You-Ting Huang, Jan-Chi Yang, Tse-Ming Chen, Ali G Moghaddam*, Ching-Hao Chang*",
+      "journal": "Phys. Rev. B",
+      "vol": "109",
+      "pages": "134419",
+      "url": "https://doi.org/10.1103/PhysRevB.109.134419",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2023,
+      "title": "Engineering the strain and interlayer excitons of 2D materials via lithographically engraved hexagonal boron nitride",
+      "authors": "Yu-Chiang Hsieh, Zhen-You Lin, Shin-Ji Fung, Wen-Shin Lu, Sheng-Chin Ho, Siang-Ping Hong, Sheng-Zhu Ho, Chiu-Hua Huang, Kenji Watanabe, Takashi Taniguchi, Yang-Hao Chan, Yi-Chun Chen*, Chung-Lin Wu*, Tse-Ming Chen*",
+      "journal": "Nano Letters",
+      "vol": "23",
+      "pages": "7244–7251",
+      "url": "https://doi.org/10.1021/acs.nanolett.3c01208",
+      "tags": [
+        "On the Cover"
+      ],
+      "also": []
+    },
+    {
+      "year": 2022,
+      "title": "Twisted oxide lateral homostructures with conjunction tunability",
+      "authors": "Ping-Chun Wu, Chia-Chun Wei, Qilan Zhong, Sheng-Zhu Ho, Yi-De Liou, Yu-Chen Liu, Chun-Chien Chiu, Wen-Yen Tzeng, Kuo-En Chang, Yao-Wen Chang, Junding Zheng, Chun-Fu Chang, Chien-Ming Tu, Tse-Ming Chen, Chih-Wei Luo, Rong Huang, Chun-Gang Duan, Yi-Chun Chen, Chang-Yang Kuo & Jan-Chi Yang*",
+      "journal": "Nature Communications",
+      "vol": "13",
+      "pages": "2565",
+      "url": "https://doi.org/10.1038/s41467-022-30321-8",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2022,
+      "title": "Giant magnetoresistance in a chemical vapor deposition graphene constriction",
+      "authors": "Luke W. Smith*, Jack O. Batey, Jack A. Alexander-Webber, Yu-Chiang Hsieh, Shin-Jr Fung, Tom Albrow-Owen, Harvey E. Beere, Oliver J. Burton, Stephan Hofmann, David A. Ritchie, Michael Kelly, Tse-Ming Chen, Hannah J. Joyce, and Charles G. Smith",
+      "journal": "ACS Nano",
+      "vol": "16",
+      "pages": "2833–2842",
+      "url": "https://doi.org/10.1021/acsnano.1c09815",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2022,
+      "title": "Electrically controllable Kondo correlation in spin-orbit-coupled quantum point contacts",
+      "authors": "Luke W. Smith, Hong-Bin Chen, Che-Wei Chang, Chien-Wei Wu, Shun-Tsung Lo, Shih-Hsiang Chao, I. Farrer, H. E. Beere, J. P. Griffiths, G. A. C. Jones, D. A. Ritchie, Yueh-Nan Chen, and Tse-Ming Chen*",
+      "journal": "Phys. Rev. Lett.",
+      "vol": "128",
+      "pages": "027701",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevLett.128.027701",
+      "tags": [
+        "Featured in Physics",
+        "Editors’ Suggestion"
+      ],
+      "also": [
+        {
+          "label": "Synopsis by Marric Stephens in Physics",
+          "url": "https://physics.aps.org/articles/v15/s3"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "title": "Hall effects in artificially corrugated bilayer graphene without breaking time-reversal symmetry",
+      "authors": "Sheng-Chin Ho, Ching-Hao Chang, Yu-Chiang Hsieh, Shun-Tsung Lo, Botsz Huang, Thi-Hai-Yen Vu, Carmine Ortix, Tse-Ming Chen*",
+      "journal": "Nature Electronics",
+      "vol": "4",
+      "pages": "116–125",
+      "url": "https://doi.org/10.1038/s41928-021-00537-5",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2020,
+      "title": "High-throughput electrical characterization of nanomaterials from room to cryogenic temperatures",
+      "authors": "Luke W. Smith*, Jack O. Batey, Jack A. Alexander-Webber, Ye Fan, Yu-Chiang Hsieh, Shin-Jr Fung, Dimitars Jevtics, Joshua Robertson, Benoit J. E. Guilhabert, Michael J. Strain, Martin D. Dawson, Antonio Hurtado, Jonathan P. Griffiths, Harvey E. Beere, Chennupati Jagadish, Oliver J. Burton, Stephan Hofmann, Tse-Ming Chen, David A. Ritchie, Michael Kelly, Hannah J. Joyce, and Charles G. Smith",
+      "journal": "ACS Nano",
+      "vol": "14",
+      "pages": "15293",
+      "url": "https://doi.org/10.1021/acsnano.0c05622",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2018,
+      "title": "Imaging the zigzag Wigner crystal in confinement-tunable quantum wires",
+      "authors": "Sheng-Chin Ho, Heng-Jian Chang, Chia-Hua Chang, Shun-Tsung Lo, Graham Creeth, Sanjeev Kumar, Ian Farrer, David Ritchie, Jonathan Griffiths, Geraint Jones, Michael Pepper* & Tse-Ming Chen*",
+      "journal": "Phys. Rev. Lett.",
+      "vol": "121",
+      "pages": "106801",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.121.106801",
+      "tags": [
+        "Featured in Physics",
+        "Editors’ Suggestion"
+      ],
+      "also": [
+        {
+          "label": "Synopsis by Michael Schirber in Physics",
+          "url": "https://physics.aps.org/synopsis-for/10.1103/PhysRevLett.121.106801"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "title": "A gate-free monolayer WSe<sub>2</sub> p-n diode",
+      "authors": "Jhih-Wei Chen, Shun-Tsung Lo, Sheng-Chin Ho, Sheng-Shong Wong, Thi-Hai-Yen Vu, Xin-Quan Zhang, Yi-De Liu, Yu-You Chiou, Yu-Xun Chen, Jan-Chi Yang, Yi-Chun Chen, Ying-Hao Chu, Yi-Hsien Lee, Chung-Jen Chung, Tse-Ming Chen, Chia-Hao Chen* & Chung-Lin Wu*",
+      "journal": "Nature Communications",
+      "vol": "9",
+      "pages": "3143",
+      "url": "https://www.nature.com/articles/s41467-018-05326-x",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2017,
+      "title": "Controlled spatial separation of spins and coherent dynamics in spin-orbit-coupled nanostructures",
+      "authors": "Shun-Tsung Lo, Chin-Hung Chen, Ju-Chun Fan, L. W. Smith, G. L. Creeth, Che-Wei Chang, M. Pepper, J. P. Griffiths, I. Farrer, H. E. Beere, G. A. C. Jones, D. A. Ritchie & Tse-Ming Chen*",
+      "journal": "Nature Communications",
+      "vol": "8",
+      "pages": "15997",
+      "url": "https://doi.org/10.1038/ncomms15997",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2016,
+      "title": "Unveiling conducting pathways embedded in strongly disordered graphene",
+      "authors": "Wei-Yuan Yang, Bi-Yi Wu, Cheng-Jung Shih, Shun-Tsung Lo*, Hsin-Yen Lee*, Tse-Ming Chen, Y. H. Chang, Y. F. Chen & Chi-Te Liang",
+      "journal": "Semicond. Sci. Technol.",
+      "vol": "31",
+      "pages": "115001",
+      "url": "http://iopscience.iop.org/article/10.1088/0268-1242/31/11/115001",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2015,
+      "title": "All-electric all-semiconductor spin field-effect transistor",
+      "authors": "Pojen Chuang, Sheng-Chin Ho, L. W. Smith, F. Sfigakis, M. Pepper, Chin-Hung Chen, Ju-Chun Fan, J. P. Griffiths, I. Farrer, H. E. Beere, G. A. C. Jones, D. A. Ritchie & Tse-Ming Chen*",
+      "journal": "Nature Nanotechnology",
+      "vol": "10",
+      "pages": "35",
+      "url": "http://www.nature.com/articles/nnano.2014.296",
+      "tags": [],
+      "also": [
+        {
+          "label": "News & Views by Marc Cahay in Nature Nanotechnology 10, 21–22 (2015)",
+          "url": "https://doi.org/10.1038/nnano.2014.305"
+        },
+        {
+          "label": "Research Highlights by David Ciudad in Nature Materials 14, 134 (2015)",
+          "url": "https://doi.org/10.1038/nmat4207"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "title": "Magnetic focusing with quantum point contacts in non-equilibrium transport regime",
+      "authors": "Tse-Ming Chen*, M. Pepper, I. Farrer, G. A. C. Jones & D. A. Ritchie",
+      "journal": "Appl. Phys. Lett.",
+      "vol": "103",
+      "pages": "093503",
+      "url": "http://dx.doi.org/10.1063/1.4819489",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2013,
+      "title": "Controllable disorder in a hybrid nanoelectronic system: realization of a superconducting diode",
+      "authors": "Shun-Tsung Lo, Kuang Yao Chen, Sheng-Di Lin, J.-Y. Wu, T. L. Lin, M. R. Yeh, Tse-Ming Chen & C.-T. Liang*",
+      "journal": "Scientific Reports",
+      "vol": "3",
+      "pages": "2274",
+      "url": "http://www.nature.com/srep/2013/130724/srep02274/full/srep02274.html",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2013,
+      "title": "Non-ohmic behavior of carrier transport in highly disordered graphene",
+      "authors": "Shun-Tsung Lo, Chiashain Chuang, R. K. Puddy, Tse-Ming Chen, C. G. Smith* & C.-T. Liang*",
+      "journal": "Nanotechnology",
+      "vol": "24",
+      "pages": "165201",
+      "url": "http://dx.doi.org/10.1088/0957-4484/24/16/165201",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2012,
+      "title": "All-electrical injection and detection of a spin-polarized current using 1D conductors",
+      "authors": "Tse-Ming Chen*, M. Pepper, I. Farrer, G. A. C. Jones, and D. A. Ritchie",
+      "journal": "Phys. Rev. Lett.",
+      "vol": "109",
+      "pages": "177202",
+      "url": "http://link.aps.org/doi/10.1103/PhysRevLett.109.177202",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2012,
+      "title": "Evidence for formation of multi-quantum dots in hydrogenated graphene",
+      "authors": "C. Chuang, P. K. Puddy, M. R. Connolly, S.-T. Lo, H. D. Lin, Tse-Ming Chen, C. G. Smith* & C.-T. Liang*",
+      "journal": "Nanoscale Research Lett.",
+      "vol": "7",
+      "pages": "459",
+      "url": "http://www.nanoscalereslett.com/content/7/1/459/abstract",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2012,
+      "title": "Experimental evidence for Efros-Shklovskii variable range hopping in hydrogenated graphene",
+      "authors": "C. Chuang, P. K. Puddy, H.-L. Lin, S.-T. Lo, Tse-Ming Chen, C. G. Smith* & C.-T. Liang*",
+      "journal": "Solid State Communications",
+      "vol": "152",
+      "pages": "905–908",
+      "url": "http://dx.doi.org/10.1016/j.ssc.2012.02.002",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2010,
+      "title": "Direct observation of nonequilibrium spin population in quasi-one-dimensional nanostructures",
+      "authors": "Tse-Ming Chen*, A. C. Graham, M. Pepper, I. Farrer, D. Anderson, G. A. C. Jones & D. A. Ritchie",
+      "journal": "Nano Letters",
+      "vol": "10",
+      "pages": "2330–2334",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/nl903314j",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2009,
+      "title": "Non-Kondo zero-bias anomaly in quantum wires",
+      "authors": "Tse-Ming Chen*, A. C. Graham, M. Pepper, I. Farrer & D. A. Ritchie",
+      "journal": "Phys. Rev. B",
+      "vol": "79",
+      "pages": "153303",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.79.153303",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2009,
+      "title": "Odd-even spin effects and variation of g factor in quasi-one-dimensional subband",
+      "authors": "Tse-Ming Chen*, A. C. Graham, M. Pepper, F. Sfigakis, I. Farrer & D. A. Ritchie",
+      "journal": "Phys. Rev. B",
+      "vol": "79",
+      "pages": "081301(R)",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.79.081301",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2008,
+      "title": "Bias-controlled spin polarization in quantum wires",
+      "authors": "Tse-Ming Chen*, A. C. Graham, M. Pepper, I. Farrer & D. A. Ritchie",
+      "journal": "Appl. Phys. Lett.",
+      "vol": "93",
+      "pages": "032101",
+      "url": "https://aip.scitation.org/doi/abs/10.1063/1.2963478",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2008,
+      "title": "Spontaneous spin polarization in one dimension under finite dc-bias",
+      "authors": "Tse-Ming Chen*, A. C. Graham, M. Pepper, I. Farrer & D. A. Ritchie",
+      "journal": "Physica E",
+      "vol": "40",
+      "pages": "1295",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1386947707003827",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2005,
+      "title": "Zero-field spin splitting in modulation-doped AlGaN/GaN two-dimensional electron systems",
+      "authors": "K.-S. Cho, T.-Y. Huang, H.-S. Wang, M.-G. Lin, Tse-Ming Chen, C.-T. Liang*, Y.-F. Chen & Ikai Lo",
+      "journal": "Appl. Phys. Lett.",
+      "vol": "86",
+      "pages": "222102",
+      "url": "https://aip.scitation.org/doi/abs/10.1063/1.1929876",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2004,
+      "title": "Evolution of the second lowest extended state as a function of effective magnetic field in the fractional quantum Hall regime",
+      "authors": "Tse-Ming Chen, C.-T. Liang*, M. Y. Simmons, D. A. Ritchie & M. Pepper",
+      "journal": "Chinese Journal of Physics",
+      "vol": "42",
+      "pages": "307",
+      "url": "http://psroc.org/cjp/download.php?type=paper&vol=42&num=3&page=307",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2004,
+      "title": "Transport and quantum lifetime dependence on electron density in gated GaAs/AlGaAs heterostructure",
+      "authors": "Tse-Ming Chen, C.-T. Liang*, M. Y. Simmons, Gil-Ho Kim & D. A. Ritchie",
+      "journal": "Physica E",
+      "vol": "22",
+      "pages": "312–335",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1386947703008506",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2004,
+      "title": "Conventional and microwave-modulated Shubnikov-de Haas oscillations in GaN electron systems",
+      "authors": "J. R. Juang, D. R. Hang, T.-Y. Huang, W. K. Hung, Y. F. Chen, Gil-Ho Kim, Ming-Gu Lin, Tse-Ming Chen, C.-T. Liang*, Y. Lee, Jae-Hoon Lee & Jung-Hee Lee",
+      "journal": "Physica E",
+      "vol": "21",
+      "pages": "631–635",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1386947703006623",
+      "tags": [],
+      "also": []
+    },
+    {
+      "year": 2003,
+      "title": "Transport in a gated Al<sub>0.18</sub>Ga<sub>0.82</sub>N/GaN electron system",
+      "authors": "J. R. Juang, T.-Y. Huang, Tse-Ming Chen, M.-G. Lin, Gil-Ho Kim, Y. Lee, C.-T. Liang*, D. R. Hang, Y. F. Chen & Jen-Inn Chyi",
+      "journal": "J. Appl. Phys.",
+      "vol": "94",
+      "pages": "3181",
+      "url": "https://aip.scitation.org/doi/abs/10.1063/1.1594818",
+      "tags": [],
+      "also": []
+    }
+  ]
+}
