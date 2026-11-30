@@ -199,7 +199,7 @@ const arrow = `<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d
 const slideTones = ["gold", "cyan", "violet"];
 page(
   "index.html",
-  `${SITE} | Tse-Ming Chen Group, National Cheng Kung University`,
+  `${SITE} | TM Group, NCKU`,
   "The Nanoelectronics Lab (TM Group) at NCKU Physics and QFort explores quantum phenomena and engineers quantum devices and systems, from device design and nanofabrication to cryogenic electrical and microwave measurements.",
   `<section class="hero slideshow" aria-labelledby="hero-title" aria-roledescription="carousel" data-interval="7000">
   <div class="hero-media">
