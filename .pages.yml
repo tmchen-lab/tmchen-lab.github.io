@@ -235,7 +235,7 @@ content:
     path: content/home.json
     format: json
     fields:
-      - { name: eyebrow, label: Small line above the headline, type: string }
+      - { name: eyebrow, label: Small gold line under the lab name (top of every page), type: string }
       - { name: headline, label: Headline, type: string }
       - { name: intro, label: Introduction (keep it to one or two sentences), type: text, list: true }
       - { name: team, label: "“The people” text", type: text }

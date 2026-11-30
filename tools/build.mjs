@@ -83,7 +83,7 @@ const NAV = [
   ["contact.html", "Contact"],
 ];
 
-// The group logo (assets/logo.png, cropped from images/logo2.png). Its black background is
+// The group logo (assets/logo.png): a glowing gold-to-blue ring, 2026-11. Its black background is
 // keyed to a transparent background so it sits cleanly on any dark area.
 const MARK = `<img class="mark" src="assets/logo.png" width="240" height="240" alt="">`;
 
@@ -110,7 +110,7 @@ const header = (active) => `
 <header class="site-header">
   <a class="brand" href="index.html"${active === "index.html" ? ' aria-current="page"' : ""}>
     ${MARK}
-    <span class="brand-name">${SITE}</span>
+    <span class="brand-text"><span class="brand-name">${SITE}</span><span class="brand-sub">${eyebrow}</span></span>
   </a>
   <nav class="nav" aria-label="Main">
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
@@ -209,7 +209,6 @@ page(
     ${slides.map((p, i) => has(p.credit) ? `<p class="credit slide-credit${i ? "" : " is-on"}" data-slide="${i}"${i ? ' aria-hidden="true"' : ""}>${p.credit}</p>` : "").join("")}
   </div>
   <div class="hero-copy">
-    <p class="hero-eyebrow">${eyebrow}</p>
     <h1 id="hero-title">${headline}</h1>
     ${homeIntro.map((p) => `<p class="hero-lede">${p}</p>`).join("\n    ")}
     <a class="btn" href="research.html">Explore our research ${arrow}</a>
