@@ -374,8 +374,7 @@ page(
   `${pageHero("Publications", site.intros.publications, photos.publications)}
 
 <div class="wrap narrow pubs">
-  <section aria-labelledby="journal-h">
-    <h2 id="journal-h" class="sec-title">Journal articles</h2>
+  <section aria-label="Journal articles">
     <ol class="pub-list">${groupPubs.map(pubEntry).join("")}
     </ol>
   </section>
